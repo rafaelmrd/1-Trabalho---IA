@@ -1,0 +1,3 @@
+1º Abra o arquivo 'Arquivo do Colab.ipynb' no Colab.
+
+2º Faça o upload do arquivo 'project-anatel-noise.zip' para o Colab e execute cada trecho do 'Arquivo do Colab.ipynb' no Colab, um seguido do outro.
